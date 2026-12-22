@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+.vs/
+.vscode/
+k8s/secret.env
+.env
+*.user
+
+*.tar

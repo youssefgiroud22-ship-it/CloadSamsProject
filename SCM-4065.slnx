@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AllocationService/AllocationService.csproj" />
+  <Project Path="ComputeCreditsService/ComputeCreditsService.csproj" />
+</Solution>
